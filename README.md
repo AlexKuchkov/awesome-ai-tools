@@ -76,6 +76,8 @@ A curated, categorized list of AI-powered tools across QA, coding, content, vide
 | Animoto        | AI slideshow & promo video maker    | ⚠️ Limited| [animoto.com](https://animoto.com) |
 
 
+
+| ViralForge | Local video structure analysis and editable projects via CLI/MCP | Open-source local tools | [GitHub](https://github.com/fendouai/ViralForge) |
 ## Design & Creativity
 
 | Tool           | Use Case                          | Free Plan | Link                             |
