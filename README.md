@@ -113,6 +113,8 @@ A curated, categorized list of AI-powered tools across QA, coding, content, vide
 
 
 
+
+| Whiteboard AI Tutor | Structured drawing instructions and recorded whiteboard lessons | Free playback; generation needs API keys | [GitHub](https://github.com/molly554/whiteboard-ai-tutor) |
 ## Contributing
 
 Have an awesome AI tool to suggest ?  
