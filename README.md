@@ -98,6 +98,7 @@ A curated, categorized list of AI-powered tools across QA, coding, content, vide
 | Trello + Butler AI | Workflow automation            | ✅ Free       | [trello.com](https://trello.com) |
 | Magical        | Autofill, quick responses          | ✅ Free       | [magical.ai](https://www.magical.ai) |
 | Tactiq         | AI meeting transcription (Zoom, GMeet) | ✅ Free | [tactiq.io](https://tactiq.io) |
+| WhoaWant AI Stack Cost Calculator | Total monthly/yearly cost of your AI tool stack | ✅ Free | [whoawant.com/en/tools/ai-stack-cost](https://whoawant.com/en/tools/ai-stack-cost/) |
 
 
 ## Other Useful Tools
