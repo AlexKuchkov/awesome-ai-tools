@@ -109,6 +109,7 @@ A curated, categorized list of AI-powered tools across QA, coding, content, vide
 | You.com         | AI-driven private search         | ✅ Free       | [you.com](https://you.com) |
 | Tome            | AI slide deck creation           | ✅ Free       | [tome.app](https://tome.app) |
 | Gamma App       | Presentation + docs generator    | ✅ Free       | [gamma.app](https://gamma.app) |
+| SealedIn | Private AI API without registration; uncensored and abliterated models | Free MCP discovery; paid inference | [sealedin.ai](https://sealedin.ai/) |
 | Adept AI        | Multi-action assistant           | ❌ Paid       | [adept.ai](https://www.adept.ai) |
 
 
