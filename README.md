@@ -1,3 +1,4 @@
+
 # Awesome AI Services & Tools
 A curated, categorized list of AI-powered tools across QA, coding, content, video, audio, design, productivity, and more-with free/limited/paid status noted.
 
@@ -35,6 +36,7 @@ A curated, categorized list of AI-powered tools across QA, coding, content, vide
 | Cursor           | Full AI coding IDE                 | ⚠️ Limited| [cursor.so](https://www.cursor.so) |
 | Codium AI        | AI code analysis/test generation   | ✅ Free       | [codium.ai](https://www.codium.ai) |
 | Tabnine          | Code completion engine             | ⚠️ Limited| [tabnine.com](https://www.tabnine.com) |
+| Seb AI | Free AI chat with a Coder model, no sign-up needed | ✅ Free | [sebaioffical.lovable.app](https://sebaioffical.lovable.app) |
 
 
 ## Writing & Content Creation
