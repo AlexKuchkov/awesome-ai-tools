@@ -69,6 +69,7 @@ A curated, categorized list of AI-powered tools across QA, coding, content, vide
 | Synthesia      | AI avatar video                     | ❌ Paid       | [synthesia.io](https://www.synthesia.io) |
 | Pictory        | Blog/article to video               | ⚠️ Limited| [pictory.ai](https://pictory.ai) |
 | Runway ML      | AI video editing, motion tracking   | ⚠️ Limited| [runwayml.com](https://runwayml.com) |
+| GenPlenty      | Text and still images to video      | ❌ Paid       | [genplenty.com](https://genplenty.com/) |
 | HeyGen         | Realistic talking avatars           | ⚠️ Limited| [heygen.com](https://www.heygen.com) |
 | InVideo        | Social videos, ads                  | ✅ Free       | [invideo.io](https://invideo.io) |
 | Descript       | Edit audio + video with transcript  | ⚠️ Limited| [descript.com](https://www.descript.com) |
